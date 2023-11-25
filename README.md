@@ -26,12 +26,16 @@ Theme
 
 Primary Feature
 
-> To identify one of the 5 trained poses (downward dog, plank, tree, warrior 1 and warrior 2)
+> To identify one of the 3 idles (standing, sitting & lying)
 
 Secondary Feature
 
-> To identify the similarity percentage of the trained pose
+> To identify one of the 5 trained poses (dog, plank, tree, warrior1 & warrior2)
 
 Tertiary Feature
+
+> To identify the similarity percentage of the trained pose
+
+Quaternary  Feature
 
 > To identify any trained equipment (ball, block & mat)
