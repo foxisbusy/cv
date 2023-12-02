@@ -1,0 +1,139 @@
+{
+  "version": "5.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "STANDING",
+      "points": [
+        [
+          37.39999999999999,
+          0.5
+        ],
+        [
+          36.3,
+          8.2
+        ],
+        [
+          36.39999999999999,
+          19.2
+        ],
+        [
+          38.099999999999994,
+          30.400000000000002
+        ],
+        [
+          39.7,
+          35.5
+        ],
+        [
+          39.89999999999999,
+          45.5
+        ],
+        [
+          40.39999999999999,
+          54.8
+        ],
+        [
+          42.39999999999999,
+          58.099999999999994
+        ],
+        [
+          41.3,
+          64.8
+        ],
+        [
+          42.7,
+          71.2
+        ],
+        [
+          41.2,
+          76.7
+        ],
+        [
+          38.89999999999999,
+          83.8
+        ],
+        [
+          37.89999999999999,
+          92.3
+        ],
+        [
+          37.8,
+          99.0
+        ],
+        [
+          48.599999999999994,
+          99.0
+        ],
+        [
+          49.0,
+          93.0
+        ],
+        [
+          50.0,
+          87.3
+        ],
+        [
+          54.8,
+          85.1
+        ],
+        [
+          53.89999999999999,
+          76.89999999999999
+        ],
+        [
+          57.2,
+          61.89999999999999
+        ],
+        [
+          59.7,
+          52.89999999999999
+        ],
+        [
+          63.0,
+          41.099999999999994
+        ],
+        [
+          62.0,
+          31.3
+        ],
+        [
+          60.599999999999994,
+          28.099999999999998
+        ],
+        [
+          65.1,
+          26.099999999999998
+        ],
+        [
+          65.3,
+          20.500000000000004
+        ],
+        [
+          63.099999999999994,
+          15.099999999999998
+        ],
+        [
+          59.8,
+          10.8
+        ],
+        [
+          57.39999999999999,
+          6.5000000000000036
+        ],
+        [
+          55.5,
+          0.40000000000000213
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "..\\IMAGES\\standing_82.png",
+  "imageData": "iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAMAAABHPGVmAAAA/1BMVEX////8/f3//v/7+/v///39///7///+/v/+///9/f4/SFFDTFX9//06QUr3+PjS2dg7RU42PkZCSk8+RkvP1tXW3NpJUFXh6Oj3+/3W4N/z9/fc4OAyOkD5+/jL09Ln7OvJz81/hYTw8/RHTVLq8PHb5eT6//yUnJvf5ONMVFtSWV7+/Pyvtra0u7qdo6ONlJRHUFrEzc2qr7B4fn2FjY3Fycijq6u/yMdlbW+8w8JYXmNscnL9/Pi4wL+2mIzv7+zDpppgZ2hyd3j59vErMTXRtqmJcGvFr6Pc087TzMjCuLKZfnisi4DVw7eqoZ7p4tyXh4JgVVB9YFYhHhxNPjeVu77SAAAKHklEQVR4nLWaaX+aShfARfzhKAiyK8gOggRQUcQlxmjM2jZN2n7/z3IPpulz+6Lqc0MneRcz/zn7OTNWKicW0hDWV4c7fxH0RSbZzha2rahpgOMX1QtY1VMbnLMAQvc1MYitCfzEMqMajN1J/WqxLi7wUiA2jhAtm6IauNnY9PJAdsepb0WVBo4XmDIYFYQo2xB1VV3HC2EsyrpvDXVb7jRwmr4ASikQGiFkr4eTRJRF3YutecKoqiy7BKbhtVqNKgUCCLyvMkI02TGL3TaTGV1QDUMmCJARVikQDSmIYEwzV3TLykVdF7zubDdNlQ5BUf1+ORAM2Zprgq6EPAWWLseWleiuKLtawShJXeBdsm9NhpFgpLm3Xg3HnjDuKobS1/r9vlIOBLyLVg1xba1i21tOma45lr106OcK1dc0qlYGBLyLIkQxK4IwlSLPy8XucDWTAzXYaBRVKwWCNFoxoowR43y8ZexFV5+u1nZgBgZIsdlclgLBNITcZGhZu+0uzAQ92SWunAkBs47Mm1qtHAhC+IYOXNUMVEb2o+FUZ8AFFtMkVm82m5ty1IUhpCmCmOmxqc+YJHEzVYl3Q0EVHx8fNrWSIDii1STW13maz5KJY4mMZT1snu6fnp4ev97clKMujKaNLI18f5iks/XCmk30r/fPV/f391++fHm4vKzU8Uod+yAEUUgRFmYQMKIZR7PpcGG+Pl9fX93fAuXh602lgoO8H4NoNIYI0QxEWQ08RsijxdB5efl8dXV9fX375cvjBi8IH5UEwzE1sfyJtVut5qtluN29fv/x6eoaMLf3tw9f6Uq9Uvx+ZFEahmgzNkVQV7crqwvx8cfrt+/fClnuAfJglwABD6YUJtNNM2O6QpdhAPLy7ce3u8/XIMot6KsEiKZpiDD0LBBNxkzTWfxkvXz6/OnzQZTb26dsU8HqH5eEwu1suJrsdv7Mn0V++nh3d3V1dffpM9j+/ksBwU5BMAyrH/sIQDCCWQQMLEFgxODh8fn17vrq0x0o7P76+mEDPnxkg/o5EKiMCkGbWZaZuiDouviwebj79nIHEHCx+yfwLuxkoJyC0EWCtFVxYY5nk/nEnz1PVtbq9e7lE0DuH79e1jH6wxDoVmzCSOaTCSReUxB8MzM3Ty/Prz/2r8+H3IXT2sclQZhiBAYEipjH61xcZAyjCmn6/JwZkIQv6pimnbL8SZvYNiIINRPNDKIkGm59xsujdBibLkKGodB4HcPxY4LA9icloZBmdzqGGfu77Wqa5GN/bvkz3Z/6XYIgOgDAIPP8cYt6HTz8DHVpGqH6lr9mul1GH4/HgucxYybXFQLMVeS2Yv1RE1jhfH8WE/4M54RemOjbhiEwgi7ohrAAjXU9WfQ8ASRBB8Ifz1nI8ecDvEGwnxBCs4XAFRYxKCnK4hiqytSfpbL9tgkw/jPkQHmDEFo3mQ7XIuRIpqvnUeQxIIzSOZykYPxXyNsGqGjuCKLv5plqdMddQ/RcRc7HsiGLqoHXj8lRQP58gH99AiBYH7xIFLr62FzHw91qvrNW8yQWZAOr4EcZZ0AO6w3Sp9eJP/TjeGGassdAWcnz9SJWG5Xjm5wBKBYFEFAXbeqGkSXWNM8N2dQZb63LhIsam+MHPRPybnhZlk3TM+PdfJhG+Vj3PNkW6UrjlMbPghTzCZjEnaULoQuLGa+jKPItaxjpYPjGWZuchGAU6oAkgZkOreksVyHqwX1lebxeZ8GxYP7/IUogwMG7kb+aprnQ9SCzdA0bVehSILh2iPhAVQNV0GF2zBNrN52toT0yZPdMnZ+EHGxCq8NhsvAMD3TV9br5zJ9M04wxGuXoq4gTjSBkWVz4k50fwwR8cAC3K5hMOWPpO6SvjvXANYQomQzTMTA8hvEKmxilQIo4wQjblLbT2WLMeOo4na5WMHB3XdfofLTTfl91wFCK22s5g95+7q8FD4JlAck+Wag2XsoMVKlWMUiStB3Ol/vvPWnfW04jXZZBDk81KPqyREiHtpbsvheGLMn3es25H489W7UpWysLghVOHPHfWw7HO61Wu9lmW+TSSlJlUysZwu05jmNZvtUmm61mOAqlRNFqNyVBisJFELMeKGspDVoHSKs5mG8DhSoJUlyXFpC8tx84To/n+BYgRgNyHhMd6qYcw+MXAIEqH0g9tjfgeywLDHJELkNXIbRy7goq1Z+SEDPOkfg9WAUs32yS4c6AvHkw/OksearQv0M67pTvcdyeP7hXuzmYuAXk8tD2nKIc6/9+k6RjcXzPYd8gTZKc2gWE+tk5HU8vRSd67CSFd1FF56U6UsjyXOugLnLQTBSAFBd3RVePH+13z4cErVAK+d4BQo4G7QjqJYafAXkbHY6q6+Ki+ARABGnLgXfxPDCA0hwDhHqDHFPXweanDP8LMgu3EluESWEQ8GGmgGi1U4aH7U+Xg1+QZC5JPQh4yFvAGEheh8AQXauccOHDEHQOpNEAiDWXuDbZ7rU4ieSk0LE7iKJrl6dsetLzfocsHZInQRBOcjhnsOw0UJ2uaYdxrixIxxpwJNdkwX0LiGQR6A1ywnHOgtRqhWsAZOqAnprsiCwgnJMQdegwLi6x44KcdKzfIITvSCOuzQ7A7IUka6ID8+Jl7dQAcibkPUFKA4lvt0ckaA1MwhAKwipaOVn4FyQahCQULIA0OSecGwCplw6JByHHtgck5HneWa46AIEpv2RIOpcO1YptSc6glRBEMf+UVLTeIR1/zhXVqg1phXP4+K9AiMmcI0nohgDD8wPh70iyXTkjqdliyTbL8Vvjr0Dc5ZzjeLbXavKtgTNR/gqku91CmmdZKO/N0Bl2/gpkvFu+lV6WlAYcONffgEQTKIs9tkmy0Ni10gJClQapwnzbQYQ9D1sFAlqIQW/Ug9rb7xMUQqUwDhBI9dkS5AB1NdsjqFz7HBj9PkDKoVwABHWUqQRjyagNaWVAhs3v43Ih0AvjqGOEvX0PlAWdNsv2lj2FLleSaoVGdYFn+UOPUvR1e3ZvgyQYRZVkkqK5oxso4qUwJJsjsoh4jlu5pUMaHTSEktsGDy6Mz1oLglCg6lLl3HlU3hpuGk3CpdNqQwYm2Z0OpYQmSobQEIzWtuWQrdZo1N4vZWjnbap4wK6W9EWMqlLFK4jehZJEvpWsZQDRjpUKqdDVegW5u+VAAsaoyYZzmaAPD/ElQqpVvNEwJiuJb4EgJBkOXUL7F6ReP/Na9igEV+yOuto6fKvIXKE0roOutFq5EBrHkbB0JK4o8ORyYCOFom5+QRpvLwIfuy0C56qjLOQcBxiQVVbFU8dl7bJciFLBsXUo8cVEClaZUjRlawdI9WzIqcePyxqNiHgJSasovO3WpKJhFfz9GwXVyvH3k/MgFwdI9A7h+V3xdIn/9v9HIYeXoNMQHBFp+BPS5FeFZrTfNjkBwbWTkJvaBerM/gfZFlLQ/97klLrq2D81BVdemExQaQAAAABJRU5ErkJggg==",
+  "imageHeight": 100,
+  "imageWidth": 100
+}
