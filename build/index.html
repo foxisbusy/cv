@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide</title>
+    <style>
+        body{
+            background-color: #d0e6fc;
+        }
+        .title {
+            font-family: Arial;
+            font-weight: bold;
+            font-size: 70px;
+            width: 500px;
+            height:80px;
+            text-align:center;
+            margin-top: 50px;
+            opacity: 0.7;
+  
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .filler{
+            font-family:'Times New Roman', Times, serif;
+            font-weight:bold ;
+            font-size: 25px;
+            border-color: red;
+            border-style: solid;
+            border-radius: 5px;
+            height:4200px;
+            width: 520px;
+            margin-right: auto;
+            margin-left: auto;
+           
+        }
+        li{
+            margin-right: 10px;
+            padding: 5px 0px;
+        }
+        img{
+            height: 300px;
+            width: 350px;
+        }
+    </style>
+</head>
+<body>
+    <p class="title">
+        Guide Book
+    </p>
+    
+    <p>
+        <ul class="filler">
+            <li>To start, click on  <i>Begin</i> </li>
+            <li>This turns on your webcam</li>
+            <li>From here, you should see bounding boxes trying to detect your current position.</li>
+            <li>This model detects 5 different poses:</li>
+            <ol>
+                <li>Dog</li>
+                <img src="Images/Dog.png">
+                <li>Plank</li>
+                <img src="Images/Plank.png">
+                <li>Tree</li>
+                <img src="Images/Tree.png">
+                <li>Warrior1</li>
+                <img src="Images/Warrior1.png">
+                <li>Warrior2</li>
+                <img src="Images/Warrior2.png">
+            </ol>
+            <li>It also identifies idling such as:</li>
+            <ol>
+                <li>Standing</li>
+                <img src="Images/Standing.png">
+                <li>Sitting</li>
+                <img src="Images/Sitting.png">
+                <li>Lying</li>
+                <img src="Images/Lying.png">
+            </ol>
+            <li>Following equipment are detected too</li>
+            <ol>
+                <li>Ball</li>
+                <img src="Images/Ball.png">
+                <li>Block</li>
+                <img src="Images/Block.png">
+                <li>Mat</li>
+                <img src="Images/Mat.png">
+            </ol>
+            <li>You should also see some values, these values are a score indicating how well you are doing the pose</li>
+        </ul>
+    </p>
+
+</body>
+</html>
+
+
+
+
+
+
