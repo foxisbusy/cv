@@ -1,3 +1,4 @@
+import webbrowser
 import tkinter
 import cv2
 
@@ -18,7 +19,7 @@ def webcam():
 
 
 def html():
-    open("/index.html", "r")
+    webbrowser.open('index.html')
 
 app = tkinter.Tk()
 app.geometry("300x300")
