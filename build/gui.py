@@ -4,10 +4,11 @@
 
 
 from pathlib import Path
+from PIL import Image, ImageTk 
 
 # from tkinter import *
 # Explicit imports to satisfy Flake8
-from tkinter import Tk, Canvas, Entry, Text, Button, PhotoImage
+from tkinter import Tk, Canvas, Entry, Text, Button, PhotoImage, Label
 import webbrowser
 import cv2
 
@@ -18,20 +19,30 @@ ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/frame0")
 def relative_to_assets(path: str) -> Path:
     return ASSETS_PATH / Path(path)
 
-def webcam():
-    cap = cv2.VideoCapture(0)
-    cap.set(3,600)
-    cap.set(4,600)
+def open_camera():
 
-    while True:
-        ret, img = cap.read()
-        cv2.imshow("Webcam", img)
+    canvas.destroy()
 
-        if cv2.waitKey(1) == ord("q"):
-            break
+	# Capture the video frame by frame 
+    _, frame = vid.read() 
 
-    cap.release()
-    cv2.destroyAllWindows()
+	# Convert image from one color space to other 
+    opencv_image = cv2.cvtColor(frame, cv2.COLOR_BGR2RGBA) 
+
+	# Capture the latest frame and transform to image 
+    captured_image = Image.fromarray(opencv_image) 
+
+	# Convert captured image to photoimage 
+    photo_image = ImageTk.PhotoImage(image=captured_image) 
+
+	# Displaying photoimage in the label 
+    label_widget.photo_image = photo_image 
+
+	# Configure image in the label 
+    label_widget.configure(image=photo_image) 
+
+	# Repeat the same process after every 10 seconds 
+    label_widget.after(10, open_camera) 
 
 
 def html():
@@ -41,10 +52,24 @@ def html():
 def gh():
     webbrowser.open('https://github.com/adaptiveboost/cv')
 
+# Define a video capture object 
+vid = cv2.VideoCapture(0) 
+
+# Declare the width and height in variables 
+width, height = 300,300
+
+# Set the width and height 
+vid.set(cv2.CAP_PROP_FRAME_WIDTH, width) 
+vid.set(cv2.CAP_PROP_FRAME_HEIGHT, height) 
+
 window = Tk()
 
+window.title("2S32-EGT215 - COMPUTER VISION PROJECT")
 window.geometry("900x600")
 window.configure(bg = "#F3F6F6")
+
+label_widget = Label(window) 
+label_widget.pack() 
 
 
 canvas = Canvas(
@@ -58,6 +83,7 @@ canvas = Canvas(
 )
 
 canvas.place(x = 0, y = 0)
+
 image_image_1 = PhotoImage(
     file=relative_to_assets("image_1.png"))
 image_1 = canvas.create_image(
@@ -122,7 +148,7 @@ button_2 = Button(
     image=button_image_2,
     borderwidth=0,
     highlightthickness=0,
-    command=lambda: webcam(),
+    command=lambda: open_camera(),
     relief="flat"
 )
 button_2.place(
