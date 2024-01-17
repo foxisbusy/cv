@@ -15,13 +15,15 @@ import cv2
 OUTPUT_PATH = Path(__file__).parent
 ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/frame0")
 
-
 def relative_to_assets(path: str) -> Path:
     return ASSETS_PATH / Path(path)
 
 def open_camera():
 
-    canvas.destroy()
+    canvas.delete(image_1)   
+      
+    label_widget = Label(window) 
+    label_widget.place(width=400,height=600) 
 
 	# Capture the video frame by frame 
     _, frame = vid.read() 
@@ -56,7 +58,7 @@ def gh():
 vid = cv2.VideoCapture(0) 
 
 # Declare the width and height in variables 
-width, height = 300,300
+width, height = 1000,600
 
 # Set the width and height 
 vid.set(cv2.CAP_PROP_FRAME_WIDTH, width) 
@@ -68,8 +70,6 @@ window.title("2S32-EGT215 - COMPUTER VISION PROJECT")
 window.geometry("900x600")
 window.configure(bg = "#F3F6F6")
 
-label_widget = Label(window) 
-label_widget.pack() 
 
 
 canvas = Canvas(
