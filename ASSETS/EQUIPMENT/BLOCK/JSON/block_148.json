@@ -1,0 +1,79 @@
+{
+  "version": "5.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "BLOCK",
+      "points": [
+        [
+          33.14176245210729,
+          34.62643678160919
+        ],
+        [
+          31.60919540229885,
+          39.224137931034484
+        ],
+        [
+          31.60919540229885,
+          141.71455938697318
+        ],
+        [
+          33.524904214559385,
+          145.16283524904213
+        ],
+        [
+          36.3984674329502,
+          147.27011494252872
+        ],
+        [
+          91.37931034482759,
+          155.6992337164751
+        ],
+        [
+          98.65900383141764,
+          154.74137931034483
+        ],
+        [
+          113.98467432950193,
+          146.69540229885058
+        ],
+        [
+          117.62452107279694,
+          144.01340996168582
+        ],
+        [
+          118.58237547892722,
+          141.33141762452107
+        ],
+        [
+          119.34865900383141,
+          40.56513409961686
+        ],
+        [
+          118.96551724137933,
+          35.201149425287355
+        ],
+        [
+          115.13409961685824,
+          33.093869731800766
+        ],
+        [
+          58.62068965517241,
+          30.02873563218391
+        ],
+        [
+          37.16475095785441,
+          32.90229885057472
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "IMAGES\\block_148.png",
+  "imageData": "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",
+  "imageHeight": 175,
+  "imageWidth": 150
+}
