@@ -54,7 +54,7 @@ def open_camera():
 
 	# Capture the video frame by frame 
     _, frame = vid.read() 
-    results = model(frame, stream=True)
+    results = model(frame, stream=True, verbose=False)
     # coordinates
     for r in results:
         boxes = r.boxes
