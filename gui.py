@@ -177,13 +177,6 @@ tts = ttsclass()
 # Define a video capture object 
 vid = cv2.VideoCapture(0) 
 
-# Declare the width and height in variables 
-width, height = 1000,600
-
-# Set the width and height 
-vid.set(cv2.CAP_PROP_FRAME_WIDTH, width) 
-vid.set(cv2.CAP_PROP_FRAME_HEIGHT, height) 
-
 window = Tk()
 
 tts.welcome()
