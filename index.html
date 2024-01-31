@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+/* Create two equal columns that floats next to each other */
+        .column {
+            float: left;
+            margin-top: 0px;
+            width: 50%;
+            padding: 10px;
+            height: 770px ;
+        }
+
+        /* Clear floats after the columns */
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        body{
+            background-color: #F4F5F7;
+        }
+        .title {
+            font-family: Arial;
+            font-weight: bold;
+            font-size: 70px;
+            width: 500px;
+            height:80px;
+            text-align:center;
+            margin-top: 50px;
+            opacity: 0.7;
+  
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .filler{
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight:normal ;
+            font-size: 27px;
+            /* border-color: red; */
+            /* border-style: solid; */
+            border-radius: 5px;
+            height:770px;
+            width: 1300px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: 20px;
+           
+        }
+        .info{
+            height:200px;
+            width: auto;
+        }
+
+        .left{
+            margin-left: 25px;
+            line-height: 1.2    ;
+        }
+
+        .right{
+            margin-top: 0px;
+            margin-left: 0px;
+            margin-bottom: 0px;
+            line-height: 1.2 ;
+        }
+
+        .grid-container_poses {
+            display: grid;
+            max-height:300px;
+            width: 600px;
+            row-gap: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+        }
+
+        .grid-container_idles{
+            display: grid;
+            max-height:300px;
+            width: 600px;
+            row-gap: 20px;
+            margin-bottom: 40px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(1, 1fr);
+        }
+
+        .grid-container_equipment{
+            display: grid;
+            max-height:300px;
+            width: 600px;
+            row-gap: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(1, 1fr);
+        }
+
+        .grid_child{
+            /* border-color: red;
+            border-style: solid; */
+            height:100px;
+            width: 160px;
+            margin-top: 20px;
+        }
+        .class{
+            height:100%;
+            width: 100%;
+            object-fit: fill;
+
+        }
+        .text_under{
+            text-align: center;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            font-size: 20px;
+        }
+        .BottomImage{
+            grid-column: 1/span 3;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(1, 1fr);
+            justify-content: center ;
+            margin-left: 100px;
+            
+
+        }
+
+        .BottomImage .class img {
+            justify-content: center;
+            /* margin: 30px; */
+            /* border:1px blue solid; */
+        }
+
+    </style>
+</head>
+<body>   
+    <div class="filler">
+        <div class="column">
+            <img class="info" src="Images/HTML.png">
+
+            <p class="left"><FONT COLOR="#1C1380">
+                The camera would be turned on <br> 
+                There, strike a pose and the <br> 
+                application would detect your pose
+            </FONT></p>
+
+            <p class="left"><FONT COLOR="#1C1380">
+                Some boxes and numbers would appear<br> 
+                This shows how well you are doing<br> 
+                the poses
+            </FONT></p>
+
+            <p class="left"><FONT COLOR="#1C1380">
+                Once you are comfortable, strike your<br> 
+                best pose! Do your best to hold it!
+            </FONT></p>
+
+            <p class="left"><FONT COLOR="#1C1380">
+                After you are done,<br> 
+                You can click the close button
+            </FONT></p>
+        </div>
+
+        <div class="column">
+            <div>
+                <p class="right"><FONT COLOR="#1C1380">
+                    These are some of the poses you can do
+                </FONT></p>
+
+                <div class="grid-container_poses">
+                    <div class="grid_child">
+                        <img class="class" src="Images/Dog_new-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Dog</FONT></p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Warrior2_new-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Warrior 2</FONT></p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Tree_new-2.png">
+                        <p class="text_under" ><FONT COLOR="#1C1380">Tree</FONT></p>
+                    </div>
+                    <div class="BottomImage">
+                        <div class="grid_child">
+                            <img class="class" src="Images/Warrior1_new-2.png">
+                            <p class="text_under"><FONT COLOR="#1C1380">Warrior 1</FONT></p>
+                        </div>
+    
+                        <div class="grid_child">    
+                            <img class="class" src="Images/Plank_new-2.png">
+                            <p class="text_under"><FONT COLOR="#1C1380">Plank</FONT></p>
+                        </div>    
+                    </div>
+                </div>
+
+
+                <p class="right"><FONT COLOR="#1C1380">
+                    Idles
+                </FONT></p>
+
+                <div class="grid-container_idles">
+                    <div class="grid_child">
+                        <img class="class" src="Images/Lying_new.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Lying</FONT></p>
+                    </div>
+                    
+                    <div class="grid_child">
+                        <img class="class" src="Images/Sitting_new-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Sitting</FONT></p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Standing_new-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Standing</FONT></p>
+                    </div>
+                </div>
+
+                <p class="right"><FONT COLOR="#1C1380">
+                    Equipment
+                </FONT></p>
+                <div class="grid-container_equipment">
+                    <div class="grid_child">
+                        <img class="class" src="Images/Ball-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Ball</FONT></p>
+                    </div>
+                    
+                    <div class="grid_child">
+                        <img class="class" src="Images/Mat-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Mat</FONT></p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Block-2.png">
+                        <p class="text_under"><FONT COLOR="#1C1380">Block</FONT></p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- <div class="idles">
+                <p class="right"><FONT COLOR="#1C1380">
+                    These are some of the poses you can do
+                </FONT></p>
+
+                <div class="grid-container">
+                    <div class="grid_child">
+                        <img class="class" src="Images/Dog_new.png">
+                        <p class="text_under">Dog</p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Warrior2_new.png">
+                        <p class="text_under">Warrior 2</p>
+                    </div>
+
+                    <div class="grid_child">
+                        <img class="class" src="Images/Tree_new.png">
+                        <p class="text_under" >Tree</p>
+                    </div>
+                </div>
+            </div> -->
+
+        </div>
+<!-- #-------------------------------------------------------------------------------------------------------             -->
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
