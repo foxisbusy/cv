@@ -73,15 +73,15 @@ def start():
 
             elif (classNames[cls] == "DOG") | (classNames[cls] == "PLANK") | (classNames[cls] == "TREE") | (classNames[cls] == "WARRIOR1") | (classNames[cls] == "WARRIOR2"):
                 org = [x1, y1-5]
-                if confidence <= 50:
+                if (confidence < 50):
                     color_box = (29, 62, 199)
                     tts.red()
 
-                elif confidence <= 75:
+                elif (50 <= confidence < 75):
                     color_box = (69, 172, 244)
                     tts.yellow()
 
-                elif confidence <= 100:
+                elif (75 <= confidence <= 100):
                     color_box = (0, 255, 0)
                     tts.green()
 
