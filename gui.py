@@ -1,25 +1,33 @@
+import multiprocessing
+multiprocessing.freeze_support()
+
 import os
+import sys
 import cv2
 import math
 import webbrowser
 from gtts import gTTS
 from pathlib import Path
+from threading import Thread
 from ultralytics import YOLO
 from PIL import Image, ImageTk 
 from playsound import playsound
-from tkinter import Tk, Canvas, Entry, Text, Button, PhotoImage, Label
+from tkinter import Tk, Canvas, Button, PhotoImage, Label
+
+playing = False
 
 # --------------------------------------------------
 
 OUTPUT_PATH = Path(__file__).parent
-ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/frame0")
+ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/interface")
 
 def relative_to_assets(path: str) -> Path:
     return ASSETS_PATH / Path(path)
 
 # --------------------------------------------------
 
-model = YOLO(r"best.pt")
+model = YOLO(f"{sys._MEIPASS}/best.pt")
+# model = YOLO("best.pt")
 classNames = ["BALL", "BLOCK", "DOG", "LYING", "MAT", "PLANK", "SITTING", "STANDING", "TREE", "WARRIOR1", "WARRIOR2"]
 
 # --------------------------------------------------
@@ -75,15 +83,15 @@ def start():
                 org = [x1, y1-5]
                 if (confidence < 50):
                     color_box = (29, 62, 199)
-                    tts.red()
+                    tts('red', 'Pose detected! Hold it there...')
 
                 elif (50 <= confidence < 75):
                     color_box = (69, 172, 244)
-                    tts.yellow()
+                    tts('yellow', 'Pose detected! Keep it up!')
 
                 elif (75 <= confidence <= 100):
                     color_box = (0, 255, 0)
-                    tts.green()
+                    tts('green', 'Pose detected! Good form!')
 
                 cv2.putText(frame, classNames[cls], (x1+4, y1+29), font, fontScale, color_box, thickness)
                 cv2.putText(frame, f'{confidence}%', (x1+4, y1+57), font, fontScale, color_box, thickness)
@@ -115,75 +123,42 @@ def start():
 # --------------------------------------------------
     
 def html():
-    webbrowser.open('index.html')
-
+    webbrowser.open(f'{sys._MEIPASS}/index.html')
+    # webbrowser.open('index.html')
 
 def gh():
     webbrowser.open('https://github.com/adaptiveboost/cv')
 
 # --------------------------------------------------
 
-class ttsclass:
+def tts(name, audio):
 
     language = 'en-gb'
 
-    def welcome(self):
-
-        text = gTTS(text= 'Welcome to Asana! Click get started for more information, or click me to begin.',
-                        lang= self.language,
-                        slow= False)
+    text = gTTS(text= f'{audio}',
+                lang= language,
+                slow= False)
         
-        text.save('welcome.mp3')
-        playsound('welcome.mp3', False)
-        os.remove('welcome.mp3')
-
-    
-    def red(self):
-        
-        text = gTTS(text= 'Pose detected! Hold it there...',
-                        lang= self.language,
-                        slow= False)
-        
-        text.save('red.mp3')
-        playsound('red.mp3')
-        os.remove('red.mp3')
-
-    def yellow(self):
-
-        text = gTTS(text= 'Pose detected! Keep it up!',
-                        lang= self.language,
-                        slow= False)
-        
-        text.save('yellow.mp3')
-        playsound('yellow.mp3')
-        os.remove('yellow.mp3')
-
-    def green(self):
-
-        text = gTTS(text= 'Pose detected! Good form!',
-                        lang= self.language,
-                        slow= False)
-        
-        text.save('green.mp3')
-        playsound('green.mp3')
-        os.remove('green.mp3')
-
-
+    text.save(f'{name}.mp3')
+    playsound(f'{name}.mp3', block=False)
+    os.remove(f'{name}.mp3')
 
 # --------------------------------------------------
-
-tts = ttsclass()
 
 # Define a video capture object 
 vid = cv2.VideoCapture(0) 
 
 window = Tk()
+window.iconbitmap(f"{sys._MEIPASS}/assets/icon.ico")
 
-tts.welcome()
+tts('welcome', "Welcome to Asana! Click what's this for more information, or click me to begin.")
+playsound(f'{sys._MEIPASS}/assets/music.mp3', block=False)
+# playsound('./assets/music.mp3', block=False)
 
 window.title("2S32-EGT215 - COMPUTER VISION PROJECT")
 window.geometry("900x600")
 window.configure(bg = "#F3F6F6")
+
 
 canvas = Canvas(
     window,
@@ -269,4 +244,5 @@ button_3.place(
     height=30.0
 )
 window.resizable(False, False)
+
 window.mainloop()
