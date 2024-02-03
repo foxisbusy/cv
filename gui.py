@@ -65,11 +65,11 @@ def start():
 
             if (classNames[cls] == "BALL") | (classNames[cls] == "BLOCK") | (classNames[cls] == "MAT"):
                 color_box = (195, 153, 153)
-                org = [x1+3, y2-7]
+                cv2.putText(frame, classNames[cls], [x1+3, y2-7], font, fontScale, color_box, thickness) 
 
             elif (classNames[cls] == "LYING") | (classNames[cls] == "SITTING") | (classNames[cls] == "STANDING"):
                 color_box = (222, 140, 123)
-                org = [x1+3, y2-7]
+                cv2.putText(frame, classNames[cls], [x1+3, y2-7], font, fontScale, color_box, thickness) 
 
             elif (classNames[cls] == "DOG") | (classNames[cls] == "PLANK") | (classNames[cls] == "TREE") | (classNames[cls] == "WARRIOR1") | (classNames[cls] == "WARRIOR2"):
                 org = [x1, y1-5]
@@ -85,11 +85,11 @@ def start():
                     color_box = (0, 255, 0)
                     tts.green()
 
-                cv2.putText(frame, f'{confidence}%', (x1+4, y1+29), font, fontScale, color_box, thickness) #confidence
+                cv2.putText(frame, classNames[cls], (x1+4, y1+29), font, fontScale, color_box, thickness)
+                cv2.putText(frame, f'{confidence}%', (x1+4, y1+57), font, fontScale, color_box, thickness)
 
 
-            cv2.rectangle(frame, (x1, y1), (x2, y2), color_box, 3) #box
-            cv2.putText(frame, classNames[cls], org, font, fontScale, color_box, thickness) #class
+            cv2.rectangle(frame, (x1, y1), (x2, y2), color_box, 3) 
 
 
 	# Convert image from one color space to other 
