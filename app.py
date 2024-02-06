@@ -19,9 +19,7 @@ ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/interface")
 def relative_to_assets(path: str) -> Path:
     return ASSETS_PATH / Path(path)
 
-
-model = YOLO(f"{sys._MEIPASS}/best.pt")
-# model = YOLO("best.pt")
+model = YOLO("best.pt")
 classNames = ["BALL", "BLOCK", "DOG", "LYING", "MAT", "PLANK", "SITTING", "STANDING", "TREE", "WARRIOR1", "WARRIOR2"]
 
 def start():
@@ -99,8 +97,7 @@ def start():
 
     
 def html():
-    webbrowser.open(f'{sys._MEIPASS}/index.html')
-    # webbrowser.open('index.html')
+    webbrowser.open('index.html')
 
 def gh():
     webbrowser.open('https://github.com/adaptiveboost/asana')
@@ -121,12 +118,10 @@ def tts(name, audio):
 vid = cv2.VideoCapture(0) 
 
 window = Tk()
-window.iconbitmap(f'{sys._MEIPASS}/assets/icon.ico')
-# window.iconbitmap('./assets/icon.ico')
+window.iconbitmap('./assets/icon.ico')
 
 tts('welcome', "Welcome to Asana! Click what's this for more information, or click me to begin.")
-playsound(f'{sys._MEIPASS}/assets/music.wav', block=False)
-# playsound('./assets/music.mp3', block=False)
+playsound('./assets/music.mp3', block=False)
 
 window.title("ASANA - Ascend with artificial intelligence")
 window.geometry("900x600")
