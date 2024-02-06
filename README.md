@@ -1,41 +1,25 @@
-# 23S2-EGT215 - Computer Vision Project
-## Diploma in AI & Data Engineering
-### Nanyang Polytechnic
+# ASANA
+Ascend with artifical intelligence.
 
-Members
+## Installation
+ASANA is available as a downloadable binary from the [releases page](https://github.com/adaptiveboost/asana/releases) or as a source code.
 
-> 220369Z
+To run from the source code, follow the instructions below.
 
-> 224539J
+1. Download the source files for ASANA by cloning the repository through [Git](https://git-scm.com/downloads) or downloading it manually.
 
-> 222588Y
+```git clone https://github.com/adaptiveboost/asana.git```
 
-> 224538W
+2. Change your working directory to ASANA.
 
----
+```cd asana```
 
-Objective
+3. Install the necessary dependencies. 
 
-> To make use of our knowledge of Computer Vision as a building block to build a "real" application based on industrial equipment. 
+```pip install -r requirements.txt```
 
----
+## Authors
+This project could not be realized without the contributions of [adaptiveboost](https://github.com/adaptiveboost), [a13y](https://github.com/a13y), [Bn6666](https://github.com/Bn6666), and [Darienlah](https://github.com/Darienlah).
 
-Theme
-
-> Yoga
-
-Primary Feature
-
-> To identify one of the 3 idles (standing, sitting & lying)
-
-Secondary Feature
-
-> To identify one of the 5 trained poses (dog, plank, tree, warrior1 & warrior2)
-
-Tertiary Feature
-
-> To identify the similarity percentage of the trained pose
-
-Quaternary  Feature
-
-> To identify any trained equipment (ball, block & mat)
+## License
+[GNU GPLv3](https://choosealicense.com/licenses/gpl-3.0/)
