@@ -7,12 +7,15 @@ ASANA is available as a downloadable binary from the [releases page](https://git
 To run from the source code, follow the instructions below.
 
 1. Download the source files for ASANA by cloning the repository through [Git](https://git-scm.com/downloads) or downloading it manually.
+
 ```git clone https://github.com/adaptiveboost/asana.git```
 
 2. Change your working directory to ASANA.
+
 ```cd asana```
 
 3. Install the necessary dependencies. 
+
 ```pip install -r requirements.txt```
 
 ## Authors
