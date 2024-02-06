@@ -8,15 +8,10 @@ import math
 import webbrowser
 from gtts import gTTS
 from pathlib import Path
-from threading import Thread
 from ultralytics import YOLO
 from PIL import Image, ImageTk 
 from playsound import playsound
 from tkinter import Tk, Canvas, Button, PhotoImage, Label
-
-playing = False
-
-# --------------------------------------------------
 
 OUTPUT_PATH = Path(__file__).parent
 ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/interface")
@@ -24,13 +19,10 @@ ASSETS_PATH = OUTPUT_PATH / Path(r"./assets/interface")
 def relative_to_assets(path: str) -> Path:
     return ASSETS_PATH / Path(path)
 
-# --------------------------------------------------
 
 model = YOLO(f"{sys._MEIPASS}/best.pt")
 # model = YOLO("best.pt")
 classNames = ["BALL", "BLOCK", "DOG", "LYING", "MAT", "PLANK", "SITTING", "STANDING", "TREE", "WARRIOR1", "WARRIOR2"]
-
-# --------------------------------------------------
 
 def start():
 
@@ -39,34 +31,26 @@ def start():
     label_widget = Label(window) 
     label_widget.place(width=500,height=600) 
 
-	# Capture the video frame by frame 
     _, frame = vid.read() 
 
-    # Resize the frame
     frame = cv2.resize(frame, (500, 600))
 
-    #Flip 
     frame = cv2.flip(frame, 1)
 
     results = model(frame, stream=True, verbose=False)
 
-    # coordinates
     for r in results:
         boxes = r.boxes
 
         for box in boxes:
             
-            # bounding box
             x1, y1, x2, y2 = box.xyxy[0]
-            x1, y1, x2, y2 = int(x1), int(y1), int(x2), int(y2) # convert to int values
+            x1, y1, x2, y2 = int(x1), int(y1), int(x2), int(y2) 
 
-            # class name
             cls = int(box.cls[0])
 
-            # confidence
             confidence = math.ceil(box.conf[0]*100)
 
-            # object details
             font = cv2.FONT_HERSHEY_SIMPLEX
             fontScale = 1
             thickness = 2
@@ -99,37 +83,28 @@ def start():
 
             cv2.rectangle(frame, (x1, y1), (x2, y2), color_box, 3) 
 
-
-	# Convert image from one color space to other 
     opencv_image = cv2.cvtColor(frame, cv2.COLOR_BGR2RGBA)
 
-	# Capture the latest frame and transform to image 
     captured_image = Image.fromarray(opencv_image) 
 
-	# Convert captured image to photoimage 
     photo_image = ImageTk.PhotoImage(image=captured_image) 
 
-	# Displaying photoimage in the label 
     label_widget.photo_image = photo_image 
 
-	# Configure image in the label 
     label_widget.configure(image=photo_image) 
 
-	# Repeat the same process after every 10 seconds 
     label_widget.after(10, start)
 
     button_2['state'] = 'disabled'
 
-# --------------------------------------------------
     
 def html():
     webbrowser.open(f'{sys._MEIPASS}/index.html')
     # webbrowser.open('index.html')
 
 def gh():
-    webbrowser.open('https://github.com/adaptiveboost/cv')
+    webbrowser.open('https://github.com/adaptiveboost/asana')
 
-# --------------------------------------------------
 
 def tts(name, audio):
 
@@ -143,22 +118,19 @@ def tts(name, audio):
     playsound(f'{name}.mp3', block=False)
     os.remove(f'{name}.mp3')
 
-# --------------------------------------------------
-
-# Define a video capture object 
 vid = cv2.VideoCapture(0) 
 
 window = Tk()
-window.iconbitmap(f"{sys._MEIPASS}/assets/icon.ico")
+window.iconbitmap(f'{sys._MEIPASS}/assets/icon.ico')
+# window.iconbitmap('./assets/icon.ico')
 
 tts('welcome', "Welcome to Asana! Click what's this for more information, or click me to begin.")
-playsound(f'{sys._MEIPASS}/assets/music.mp3', block=False)
+playsound(f'{sys._MEIPASS}/assets/music.wav', block=False)
 # playsound('./assets/music.mp3', block=False)
 
-window.title("2S32-EGT215 - COMPUTER VISION PROJECT")
+window.title("ASANA - Ascend with artificial intelligence")
 window.geometry("900x600")
 window.configure(bg = "#F3F6F6")
-
 
 canvas = Canvas(
     window,
@@ -185,15 +157,6 @@ image_2 = canvas.create_image(
     704.0,
     70.0,
     image=image_image_2
-)
-
-canvas.create_text(
-    680.0,
-    568.0,
-    anchor="nw",
-    text="23S2 - EGT215 - Computer Vision",
-    fill="#7C72E9",
-    font=("Inter", 10 * -1)
 )
 
 button_image_1 = PhotoImage(
