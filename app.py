@@ -121,7 +121,7 @@ window = Tk()
 window.iconbitmap('./assets/icon.ico')
 
 tts('welcome', "Welcome to Asana! Click what's this for more information, or click me to begin.")
-playsound('./assets/music.mp3', block=False)
+playsound('./assets/music.wav', block=False)
 
 window.title("ASANA - Ascend with artificial intelligence")
 window.geometry("900x600")
